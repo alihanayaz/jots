@@ -1,3 +1,5 @@
+![JOTS logo](assets/logo.svg)
+
 # JOTS
 
 **Just Obvious Text Signals**
@@ -14,6 +16,10 @@ JOTS is a small set of plain-text signals for notes. They mark importance, doubt
 ```
 
 `!!` important, `??` or `(?)` doubtful, `??+` checked and confirmed, `(+ ...)` support, `(- ...)` objection, `;;` to research, `(: ...)` comment.
+
+The same notes on paper:
+
+![The example notes in handwriting, with the same signals](assets/paper.svg)
 
 JOTS works for any subject and needs no app or plugin. It only marks statements: storing, organizing and reviewing notes are out of scope.
 
