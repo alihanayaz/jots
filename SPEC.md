@@ -54,6 +54,28 @@ Other forms, such as `???`, `;;-` and `(!)`, are not signals.
 | `(- no evidence)` | `(-no evidence)` |
 | `(: ask again)` | `(:)` |
 
+## Examples
+
+The notes follow the order of the Signals table. The last two show how signals combine.
+
+```markdown
+- Anaximander saw the Earth as floating free in space !! (: Popper admired this idea)
+- _The starry heavens above me and the moral law within me_ !!! (: Kant, 1788)
+- Thales gave the first mathematical proof ?? (: none of his writings survive)
+- Socrates said _I know that I know nothing_ (? wording)
+- Democritus taught that the world is made of atoms ??+ (: Aristotle reports it)
+- Xenophanes (?+ fragment 34) held that human knowledge is only guesswork
+- All swans are white ??- (: black swans live in Australia)
+- _Survival of the fittest_ means that the strongest (?- the best adapted) survive
+- Science began with the search for the _arche_ (+ natural causes replaced myths)
+- Everything can be doubted (- the doubt itself cannot)
+- Why did Greek philosophy begin in Miletus? ;;
+- Who coined the word _biosphere_? ;;+ (: Eduard Suess, 1875)
+- Newton explained how bodies attract each other, but not why (: _hypotheses non fingo_)
+- _Apeiron_ means infinite (? or indefinite) ;;
+- All things are one !! ?? ;; (: Heraclitus (fragment 50))
+```
+
 ## Design Notes
 
 **Why `(?)`.** A question mark in parentheses is already a common mark for a doubtful word.
