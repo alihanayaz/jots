@@ -26,4 +26,5 @@ JOTS works for any subject and needs no app or plugin. It only marks statements:
 ## Links
 
 - [JOTS v1.0](SPEC.md) defines all signals and rules.
+- [JOTS card](https://github.com/alihanayaz/jots/releases/download/v1.0/jots-card-a6.pdf) is a printable A6 page with all signals.
 - [JOTS for Obsidian](https://github.com/alihanayaz/obsidian-jots) is an optional plugin that highlights the signals.
