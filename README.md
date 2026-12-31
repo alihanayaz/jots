@@ -23,6 +23,7 @@ The same notes on paper:
 
 JOTS works for any subject and needs no app or plugin. It only marks statements: storing, organizing and reviewing notes are out of scope.
 
-## Documents
+## Links
 
-[JOTS v1.0](SPEC.md) defines all signals and rules.
+- [JOTS v1.0](SPEC.md) defines all signals and rules.
+- [JOTS for Obsidian](https://github.com/alihanayaz/obsidian-jots) is an optional plugin that highlights the signals.
