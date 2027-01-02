@@ -82,7 +82,7 @@ The notes follow the order of the Signals table. The last two show how signals c
 
 **Why not `(!)`.** Its meaning differs between languages: irony in some, emphasis in others. Weight is therefore never bracketed.
 
-**Why `;;` and not `>>`.** When a line is wrapped, `>>` can land at the start of the next line, where Markdown turns it into a blockquote. `;;` is safe there, and it is on the first symbol page of the iOS keyboard.
+**Why `;;` and not `>>`.** When a line is wrapped, `>>` can land at the start of the next line, where Markdown turns it into a blockquote. `;;` is safe there, and it is easy to type on most keyboards.
 
 **Why comments are bracketed.** A closing bracket keeps the end of a comment visible after wrapping.
 
